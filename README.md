@@ -23,6 +23,6 @@ FP Selection is a modern and responsive car showcase website designed to present
 
 The goal of FP Selection is to provide a professional platform for displaying vehicles while improving front-end development skills through modern web design practices.
 
-## 👨‍💻 Autor
+## 👨‍💻 Author
 
-Desenvolvido por Guilherme Chaves.
+Developed by Guilherme Chaves.
